@@ -2,7 +2,7 @@
 
 Ableton Link + Link Audio integration for Unreal Engine: shared tempo/beat/phase, transport (start/stop) sync, and real-time audio channel streaming across Link peers on the local network.
 
-Git-managed (independent repo). Use `git`, not `p4`. Contains Ableton Link as a submodule (which itself nests ASIO) — initialize with `--recursive`; do NOT modify the submodule. GPLv2+ licensed. Local commits on your own feature branch are allowed. Committing to or merging into `main`, and every push, need explicit user approval each time (same policy as p4 submit). Landing procedure: root `CLAUDE.md`, "Landing a change".
+Git-managed (independent repo). Use `git`, not `p4`. Contains Ableton Link as a submodule (which itself nests ASIO) — initialize with `--recursive`; do NOT modify the submodule. GPLv2+ licensed. Local commits on your own feature branch are allowed. Pushing a feature branch and opening a PR need no approval (the pre-push hook refuses `main`, force pushes and branch deletion). Committing to or merging into `main`, and merging a PR, are the owner's: this repo is not in the merge gate's list. Landing procedure: root `CLAUDE.md`, "Landing a change".
 
 ## Notes
 - Modules: `Link4UE`, `Link4UEEditor`.
